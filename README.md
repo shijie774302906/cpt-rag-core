@@ -5,6 +5,8 @@ framework interfaces for knowledge-assisted cone penetration test interpretation
 
 ## Contents
 
+- [Engineering interaction scenarios](engineering-scenarios/): records, prediction
+  tables and verification summaries for 12 engineering scenarios.
 - `benchmarks/`: literature and standards questions, scoring structures, and
   source metadata. See [the benchmark guide](docs/benchmarks.md).
 - `cpt_core/`: Bayesian error calibration, correlated fusion, weight optimization,

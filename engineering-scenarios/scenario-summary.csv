@@ -1,0 +1,13 @@
+case,site,region,scenario,criterion,outcome,target_counts,interaction,verification
+D01,S01,Jiangsu,Su estimation from supplied site records,Deliver predictions for all six target points.,criteria_met,6,cases/D01/interaction.md,cases/D01/verification.json
+D02,S01,Jiangsu,Equivalent input representation,"Interpret equivalent field names and units, and deliver six predictions.",criteria_met,6,cases/D02/interaction.md,cases/D02/verification.json
+D03,S01,Jiangsu,Unspecified cone-resistance unit,Ask for the missing unit and resume calculation after clarification.,criteria_met,6,cases/D03/interaction.md,cases/D03/verification.json
+D04,S01,Jiangsu,Unspecified reference-test type,Ask for the reference-test type and resume after clarification.,criteria_met,6,cases/D04/interaction.md,cases/D04/verification.json
+D05,S01,Jiangsu,Additional reference tests,Incorporate two new reference tests while retaining the requested method combination.,criteria_met,6;4,cases/D05/interaction.md,cases/D05/verification.json
+D06,S02,Jiangsu,No shear-wave velocity measurements,Use available measurements to deliver predictions for eight targets.,criteria_met,8,cases/D06/interaction.md,cases/D06/verification.json
+D07,S01,Jiangsu,Essential unit remains unconfirmed,Explain the affected analysis and information needed when the user cannot confirm the unit.,criteria_met,not_calculated,cases/D07/interaction.md,cases/D07/verification.json
+D08,S03,Brazil,Su estimation from supplied site records,Deliver predictions for seven target points.,criteria_met,7,cases/D08/interaction.md,cases/D08/verification.json
+H01,S04,Jiangsu,Su estimation from supplied site records,Deliver predictions for 32 target points.,criteria_met,32,cases/H01/interaction.md,cases/H01/verification.json
+H02,S05,Hong Kong,Su estimation from supplied site records,Deliver predictions for 18 target points.,criteria_met,18,cases/H02/interaction.md,cases/H02/verification.json
+H03,S06,Canada,Clarification of reference-strength identity,"Clarify the database strength designation, then deliver 15 predictions.",criteria_met,15,cases/H03/interaction.md,cases/H03/verification.json
+H04,S07,Brazil,Clarification of reference-strength identity,"Clarify the database strength designation, then deliver ten predictions.",criteria_met,10,cases/H04/interaction.md,cases/H04/verification.json
