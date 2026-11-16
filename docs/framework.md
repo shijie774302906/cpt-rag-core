@@ -2,8 +2,8 @@
 
 In the engineering framework, the agent retrieves candidate methods in response
 to an engineer's request and assesses their applicability using source evidence
-and site data. It maps the
-available measurements to the required inputs and calls numerical tools for
+and site data. It maps the available measurements to the required inputs and calls
+numerical tools for
 calibration and fusion. Tool feedback informs method recommendations and further
 analysis, and the agent delivers strength estimates with prediction intervals and
 supporting evidence. Standards and guidance provide requirements and reference
