@@ -1,4 +1,4 @@
-"""Synthetic fixed-method calculation, independent of any real site or source corpus."""
+"""Synthetic numerical API example, independent of any real site or source corpus."""
 import json
 import numpy as np
 from cpt_core import fit_predict, local_calibration, reference_prior_center

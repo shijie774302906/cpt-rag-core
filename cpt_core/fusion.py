@@ -56,7 +56,7 @@ def reference_prior_center(method_predictions, qnet_kpa, reference_factor):
 
 def fit_predict(calibration_predictions, reference_strengths, target_predictions,
                 prior_center=None, prior=None):
-    """Calibrate a fixed method combination and return medians and 90/95% intervals."""
+    """Calibrate supplied method predictions and return medians and 90/95% intervals."""
     a, b, y = (np.asarray(v,dtype=float) for v in
                (calibration_predictions,target_predictions,reference_strengths))
     if (a.ndim != 2 or b.ndim != 2 or min(a.shape) < 1 or min(b.shape) < 1

@@ -30,7 +30,7 @@ python -m unittest discover -s tests -v
 The numerical example prints JSON. Its data are synthetic and are not the
 measurements or results used in the paper. It requires no model API or network.
 
-The fusion API accepts a fixed combination of method predictions. For a comparison
+The fusion API accepts predictions from the selected methods. For a comparison
 with and without a standards-derived prior, retain the same matrix columns and
 change only the prior center. See [the numerical guide](docs/numerics.md).
 
@@ -40,7 +40,7 @@ This package distributes selected research components. Complete agent orchestrat
 model prompts, the web service, source documents, Wiki cards, indexes, and original
 engineering datasets are not included. The interface definitions cover requests,
 evidence references and retrieval. A separate synthetic example calls the numerical
-API with a fixed matrix of method predictions; it does not implement an autonomous
+API with synthetic method predictions; it does not implement an autonomous
 agent. Obtain third-party source documents and datasets from their
 providers under the applicable terms.
 
