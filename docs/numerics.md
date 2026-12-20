@@ -8,7 +8,7 @@
 - The `n` measured reference strengths.
 - A positive `k x m` matrix at target points, with the same method-column order.
 
-All strengths are in kPa. Reference observations enter calibration only. Method
+The interface and default prior settings described here use clay strength in kPa. The manuscript uses different prior settings for sand; the clay defaults should not be treated as a sand-experiment configuration. Reference observations enter calibration only. Method
 selection and measurement-to-formula mapping are supplied by the caller.
 
 Errors are `log(method_prediction / reference_strength)`. The default

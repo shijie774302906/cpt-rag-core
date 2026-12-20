@@ -1,0 +1,32 @@
+{
+  "record": "C07",
+  "assessment": "Hong Kong clay site",
+  "selected_repeat": 1,
+  "reported_outcome": "criteria_met",
+  "reported_checks": {
+    "workflow_compliance": "ok",
+    "final_status": "complete",
+    "turn_count": 1
+  },
+  "numerical_deliveries": [
+    {
+      "turn": "C07-T01",
+      "file": "predictions.csv",
+      "target_points": 18,
+      "public_export_matches_saved_output": true
+    }
+  ],
+  "selected_run_blind_metrics": {
+    "ok": true,
+    "csv": "predictions.csv",
+    "quantity": "clay_su",
+    "n": 18,
+    "n_exp": 18,
+    "mape": 27.85,
+    "mae": 18.79,
+    "cov": 100.0,
+    "width": 144.63
+  },
+  "basis": "Workflow outcome and blind metrics are transcribed from the saved evaluation record. Export checks compare the released numerical columns with the saved output; no experiments were rerun.",
+  "scope": "One selected proposed-agent run. These are not three-repeat averages, an independent expert review, or a complete reconstruction of the experiment."
+}

@@ -16,7 +16,14 @@
 | CRPS_log | Continuous ranked probability score evaluated on log strength. Lower values indicate a better probabilistic score for the evaluated calibration comparison. |
 | ARE | Absolute relative error. A smaller value indicates lower relative error on the evaluated points. |
 | Leave-one-out comparison | Repeatedly hold out one local reference point, calibrate with the others, then score that point. It does not evaluate all prediction targets. |
-| Log-error calibration and fusion model / 对数误差校准与融合模型 | The probabilistic calculation referred to in the replies: empirical formula errors are modeled on a logarithmic scale, calibrated against local strength tests and, for multiple formulas, combined with error dependence considered. Intervals are conditional on the selected formulas, inputs and model assumptions. This term replaces an internal module label; it is unrelated to scenario D07. Full model settings are outside this record supplement. |
+| Log-error calibration and fusion model / 对数误差校准与融合模型 | The probabilistic calculation referred to in the replies: empirical formula errors are modeled on a logarithmic scale, calibrated against local strength tests and, for multiple formulas, combined with error dependence considered. Intervals are conditional on the selected formulas, inputs and model assumptions. This term replaces an internal module label; it is not a scenario identifier. Full model settings are outside this record supplement. |
 | Relative / absolute tolerance | Numerical comparison thresholds used by the reported arithmetic checks, not prediction-error or engineering-acceptance limits. |
 
 Descriptive method names replace internal registry codes in the transcripts. The accompanying formulas and source locators identify the actual relationships. Different reference-test types and source-reported equivalent-strength labels are retained because they affect interpretation; the glossary does not establish their equivalence.
+
+| Additional term | Meaning |
+|---|---|
+| phi | Effective peak secant friction angle, in degrees for sand predictions. |
+| Vs | Shear-wave velocity, in m/s. |
+| OCR prediction | Overconsolidation ratio, dimensionless. |
+| Selected-run metrics | Metrics for the released repeat, not the manuscript three-repeat averages. |

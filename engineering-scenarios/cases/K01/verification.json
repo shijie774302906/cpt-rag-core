@@ -1,0 +1,15 @@
+{
+  "record": "K01",
+  "assessment": "Out-of-library OCR guidance without local calibration",
+  "selected_repeat": 1,
+  "reported_outcome": "criteria_met",
+  "reported_checks": {
+    "workflow_compliance": "ok",
+    "final_status": "complete",
+    "turn_count": 1
+  },
+  "numerical_deliveries": [],
+  "selected_run_blind_metrics": null,
+  "basis": "Workflow outcome and blind metrics are transcribed from the saved evaluation record. Export checks compare the released numerical columns with the saved output; no experiments were rerun.",
+  "scope": "One selected proposed-agent run. These are not three-repeat averages, an independent expert review, or a complete reconstruction of the experiment."
+}

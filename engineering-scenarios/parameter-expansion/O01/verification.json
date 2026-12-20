@@ -1,0 +1,20 @@
+{
+  "record": "O01",
+  "parameter": "OCR",
+  "stages": [
+    "unregistered",
+    "registered"
+  ],
+  "stage_A_status": "complete",
+  "stage_B_status": "complete",
+  "numerical_deliveries": [
+    {
+      "stage": "B",
+      "file": "predictions.csv",
+      "target_points": 17,
+      "public_export_matches_saved_output": true
+    }
+  ],
+  "basis": "Selected two-stage execution records and an exact comparison of released numerical columns with saved Stage B outputs. No experiments were rerun.",
+  "scope": "Selected requests, replies, source locators and numerical outputs; not complete session or registration logs."
+}

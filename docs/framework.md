@@ -11,7 +11,7 @@ information where applicable.
 
 The framework can seek additional evidence, ask the engineer about missing site
 information, or adjust a calculation configuration in response to tool feedback.
-These are task-dependent decisions, rather than a mandatory fixed sequence.
+Task paths may vary, but applicable evidence checks must pass before numerical execution.
 
 `cpt_core.interfaces` defines requests, evidence references and retrieval interfaces.
 The synthetic example demonstrates the fusion API using synthetic method
@@ -21,4 +21,4 @@ The package contains no autonomous planning policy, model prompts, persistent
 memory, production service or live retrieval implementation.
 
 Study evaluation examines evidence retrieval coverage, completion of engineering
-commissions, and prediction accuracy and uncertainty in four regions.
+commissions, and prediction accuracy and uncertainty for clay and sand. Two additional tests illustrate controlled expansion to OCR and shear-wave velocity.
