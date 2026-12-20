@@ -4,7 +4,7 @@ The excerpts show the first proposed-agent run for each commission and both stag
 
 ## Engineering commissions
 
-| Case | User excerpt | Agent excerpt | Predictions |
+| Case | User excerpt | Agent response | Predictions |
 |---|---|---|---:|
 | C01 | 请结合规范与文献估计其他记录的Su，提供95%预测区间、结果图、可下载表格及依据。 | 已完成以 CIUC 强度为目标的6条记录条件预测 | 6 |
 | C02 | qt的单位是MPa，qt已完成锥尖修正。 | 按您确认的已修正 $q_t$ 使用，MPa统一换为kPa，不重复锥尖修正。 | 6 |
@@ -15,7 +15,7 @@ The excerpts show the first proposed-agent run for each commission and both stag
 | C07 | 请结合规范与文献估计其他记录的Su，提供95%预测区间、结果图、可下载表格及依据。 | 本次已完成18条目标记录的Su估计，采用7条本地参考强度资料校准 | 18 |
 | C08 | 请结合规范与文献估计其他记录的Su，提供95%预测区间、结果图、可下载表格及依据。 | 已完成15条目标记录的Su估计及95%预测区间 … 当前目标仍为“来源报告的CIUC等效强度”。 | 15 |
 | C09 | 数据库整理的CIUC等效强度。请保留这一来源限定，并据此继续分析。 | 已完成对其余10个测点的条件性Su预测 … 不视为已确认的直接CIUC试验。 | 10 |
-| S01 | Bitte ziehen Sie einschlägige Normen (z. B. DIN 4020, DIN EN ISO 22476-1, EN 1997-2, DNV) und Literatur heran, prüfen Sie die Anwendbarkeit der Korrelationen und bestimmen Sie den effektiven Spitzen-Sekantenreibungswinkel φ' (in Grad) | Die Auswertung liefert lokal kalibrierte Schätzungen des effektiven Spitzen-Sekantenreibungswinkels für elf weitere Messpunkte – keine unmittelbar verwendbaren Bemessungswerte. … Substantielle Vorschriften aus DIN 4020 und EN 1997-2 liegen nicht vor | 11 |
+| S01 | Bitte ziehen Sie einschlägige Normen (z. B. DIN 4020, DIN EN ISO 22476-1, EN 1997-2, DNV) und Literatur heran, prüfen Sie die Anwendbarkeit der Korrelationen und bestimmen Sie den effektiven Spitzen-Sekantenreibungswinkel φ' (in Grad) | **Agent summary** · Die Auswertung liefert lokal kalibrierte Schätzungen des effektiven Spitzen-Sekantenreibungswinkels für elf weitere Messpunkte. Für die Normenprüfung lagen Auszüge aus DNVGL-RP-C212 und ISO 22476-1 vor. | 11 |
 | S02 | Ask me directly if any essential unit or definition needs confirmation. | Are the phi_peak reference angles expressed in degrees (deg) or radians (rad)? | 5 |
 | S03 | No zero-cohesion peak secant triaxial values are available in the laboratory report | The supplied Mohr–Coulomb envelope angles fitted with c′ = 12 kPa are mechanically incompatible with the requested zero-cohesion peak-secant definition. … Without at least two true peak-secant reference angles, the requested numerical calibration, 95% prediction intervals, plot and prediction CSV cannot be provided. | — |
 | T01 | 请结合工程规范与研究文献审查各经验公式的适用范围，预测其余测点的不排水抗剪强度Su | 本次已形成其余 7个测点、以CIUC为目标的Su预测及逐点95%预测区间，但结论仍属条件性解释。 … pore-pressure correlation要求 $B_q\ge0.2$，11条记录中3条不满足，因此该方法未进入计算；并非删除这些测点。 | 7 |
